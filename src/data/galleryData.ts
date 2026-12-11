@@ -1,6 +1,4 @@
 import { GalleryItem } from '../types';
-import auditoriumCeremonyImg from '../assets/images/gallery_auditorium_ceremony_1796715467808.jpg';
-import campusMilestoneImg from '../assets/images/gallery_campus_milestone_1796715469581.jpg';
 
 /**
  * Memory & Certificate Book Gallery Data
@@ -13,23 +11,26 @@ import campusMilestoneImg from '../assets/images/gallery_campus_milestone_179671
  *   04_Department_Events
  *   05_Trips_and_Other_Memories
  *
- * You do NOT need 01_Best_Picks in public/: the best photos are marked with
- * `featured: true` below and appear first in "All" and in the "Best Picks" tab.
- * Do not copy the removed duplicate/blurry folder into public/ either.
+ * You do NOT need 01_Best_Picks or 06_Removed_Duplicates_and_Blurry in public/.
+ * The best photos are marked with `featured: true` below and appear first in
+ * "All" and in the "Best Picks" tab.
+ *
+ * IMPORTANT: rename this file before deploying (spaces + apostrophe break URLs):
+ *   05_Trips_and_Other_Memories/Experience of Hall's Market.jpg
+ *   -> 05_Trips_and_Other_Memories/Memory_01_Experience_of_Halls_Market.jpg
  *
  * Tip: `fit: 'cover'` fills the frame (good for 4:3 landscape photos),
  * `fit: 'contain'` shows the whole photo (good for portrait, wide and screenshot images).
- * Edit any title/caption/date below to match your real memory.
  */
 const GALLERY_BASE = '/images/Gallery';
-const photo = (folder: string, file: string) => `${GALLERY_BASE}/${folder}/${file}`;
+const photo = (folder: string, file: string) =>
+  encodeURI(`${GALLERY_BASE}/${folder}/${file}`);
 
 export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-batch-shaheed-minar',
     title: 'Batch Group Photo at Shaheed Minar',
-    caption:
-      'A big group photo with batchmates in front of the Shaheed Minar.',
+    caption: 'A big group photo with batchmates in front of the Shaheed Minar.',
     category: 'batchmates',
     categoryLabel: 'Batchmates',
     date: 'Batchmates',
@@ -66,8 +67,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-batch-cafe',
     title: 'Cafe Get-Together',
-    caption:
-      'A warm cafe gathering with friends and batchmates.',
+    caption: 'A warm cafe gathering with friends and batchmates.',
     category: 'batchmates',
     categoryLabel: 'Batchmates',
     date: 'Get-Together',
@@ -78,8 +78,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-batch-steps',
     title: 'Friends on the Campus Steps',
-    caption:
-      'Sitting together on the steps at sunset with my closest friends.',
+    caption: 'Sitting together on the steps at sunset with my closest friends.',
     category: 'batchmates',
     categoryLabel: 'Batchmates',
     date: 'Campus Life',
@@ -91,8 +90,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-batch-lab-1',
     title: 'CSE Lab Group Photo',
-    caption:
-      'The whole class together in the CSE computer lab.',
+    caption: 'The whole class together in the CSE computer lab.',
     category: 'batchmates',
     categoryLabel: 'Batchmates',
     date: 'CSE Lab',
@@ -104,8 +102,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-batch-lab-2',
     title: 'CSE Lab Group Photo II',
-    caption:
-      'Another class photo in the lab, with classmates and friends.',
+    caption: 'Another class photo in the lab, with classmates and friends.',
     category: 'batchmates',
     categoryLabel: 'Batchmates',
     date: 'CSE Lab',
@@ -128,8 +125,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-batch-line',
     title: 'Line Formation on the Field',
-    caption:
-      'Everyone lined up on the field for an event photo.',
+    caption: 'Everyone lined up on the field for an event photo.',
     category: 'batchmates',
     categoryLabel: 'Batchmates',
     date: 'Campus Life',
@@ -140,8 +136,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-batch-office',
     title: 'Office Get-Together',
-    caption:
-      'A small celebration together with batchmates in the department office.',
+    caption: 'A small celebration together with batchmates in the department office.',
     category: 'batchmates',
     categoryLabel: 'Batchmates',
     date: 'Get-Together',
@@ -152,8 +147,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-handover-wide',
     title: 'Certificate Handover in the Office',
-    caption:
-      'Receiving a certificate in the office, with everyone gathered around the table.',
+    caption: 'Receiving a certificate in the office, with everyone gathered around the table.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'Certificate Handover',
@@ -165,8 +159,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-handover-close',
     title: 'Certificate Handover, Close-up',
-    caption:
-      'A closer look at the certificate handover moment.',
+    caption: 'A closer look at the certificate handover moment.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'Certificate Handover',
@@ -190,8 +183,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-seminar-souvenir',
     title: 'Seminar Souvenir Handover',
-    caption:
-      'Receiving a souvenir from the guests at a seminar.',
+    caption: 'Receiving a souvenir from the guests at a seminar.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'Seminar',
@@ -203,8 +195,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-iupc-prize',
     title: 'IUPC 2025 Prize Receiving',
-    caption:
-      'Receiving the prize at the Inter-University Programming Contest 2025 hosted by JSTU.',
+    caption: 'Receiving the prize at the Inter-University Programming Contest 2025 hosted by JSTU.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'IUPC 2025',
@@ -216,8 +207,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-award-stage',
     title: 'Award Ceremony on Stage',
-    caption:
-      'On stage at the award ceremony, with flowers lined up along the guest table.',
+    caption: 'On stage at the award ceremony, with flowers lined up along the guest table.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'Award Ceremony',
@@ -228,8 +218,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-robotics-award',
     title: 'Robotics & IoT Conference Award',
-    caption:
-      'Receiving an award on stage at the National Conference on Robotics & IoT.',
+    caption: 'Receiving an award on stage at the National Conference on Robotics & IoT.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'Robotics & IoT Conference',
@@ -241,8 +230,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-july-trophy',
     title: 'July Uprising Day 2025 Trophy',
-    caption:
-      'The trophy from the July Uprising Day 2025 programme.',
+    caption: 'The trophy from the July Uprising Day 2025 programme.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'July Uprising Day 2025',
@@ -254,8 +242,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-friends',
     title: 'Friends with Certificates',
-    caption:
-      'Holding our certificates in front of the department building.',
+    caption: 'Holding our certificates in front of the department building.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: 'Certificate Day',
@@ -266,8 +253,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-cert-top-girls',
     title: 'Top Girls Team Envelope',
-    caption:
-      'The envelope marked "Top Girls Team" in hand, from November 2023.',
+    caption: 'The envelope marked "Top Girls Team" in hand, from November 2023.',
     category: 'certificates',
     categoryLabel: 'Certificates & Awards',
     date: '2023-11-16',
@@ -279,8 +265,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-robotics-stage',
     title: 'National Conference on Robotics & IoT',
-    caption:
-      'The conference stage with the seminar, poster presentation and robot exhibition banner.',
+    caption: 'The conference stage with the seminar, poster presentation and robot exhibition banner.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Robotics & IoT Conference',
@@ -293,8 +278,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-robotics-podium',
     title: 'The Robot Podium',
-    caption:
-      'The decorated podium with the robot design at the Robotics & IoT conference.',
+    caption: 'The decorated podium with the robot design at the Robotics & IoT conference.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Robotics & IoT Conference',
@@ -306,8 +290,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-robotics-banner',
     title: 'Robot Banner',
-    caption:
-      'The hand-painted robot banner beside the conference stage.',
+    caption: 'The hand-painted robot banner beside the conference stage.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Robotics & IoT Conference',
@@ -318,8 +301,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-iupc-frame',
     title: 'Brain Battle Photo Frame',
-    caption:
-      'Photo frame at the JSTU Programming Club IUPC, Code. Compete. Conquer.',
+    caption: 'Photo frame at the JSTU Programming Club IUPC, Code. Compete. Conquer.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'IUPC 2025',
@@ -332,8 +314,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-iupc-hall',
     title: 'IUPC 2025 Contest Hall',
-    caption:
-      'Contestants working on the problem sets inside the contest hall.',
+    caption: 'Contestants working on the problem sets inside the contest hall.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'IUPC 2025',
@@ -344,8 +325,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-iupc-lab',
     title: 'Contest Participants in the Lab',
-    caption:
-      'Participants focused during the programming contest in the computer lab.',
+    caption: 'Participants focused during the programming contest in the computer lab.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'IUPC 2025',
@@ -356,8 +336,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-july-ceremony',
     title: 'July Uprising Day 2025 Ceremony',
-    caption:
-      'The ceremony stage with the guests and students holding certificates and crests.',
+    caption: 'The ceremony stage with the guests and students holding certificates and crests.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'July Uprising Day 2025',
@@ -369,8 +348,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-wreaths',
     title: 'Memorial Wreaths Collage',
-    caption:
-      'Wreaths and the decorated stage from the memorial programme.',
+    caption: 'Wreaths and the decorated stage from the memorial programme.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Memorial Programme',
@@ -394,8 +372,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-village-model',
     title: 'Social Work Village Model',
-    caption:
-      'A detailed village model made by the Social Work department.',
+    caption: 'A detailed village model made by the Social Work department.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Department Showcase',
@@ -407,8 +384,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-seminar-group',
     title: 'Seminar Group Photo',
-    caption:
-      'Group photo with the guests in front of the flower-decorated stage.',
+    caption: 'Group photo with the guests in front of the flower-decorated stage.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Seminar',
@@ -419,8 +395,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-seminar-hall',
     title: 'Seminar Hall',
-    caption:
-      'A presentation in progress inside the decorated seminar hall.',
+    caption: 'A presentation in progress inside the decorated seminar hall.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Seminar',
@@ -431,8 +406,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-poster-decor',
     title: 'Decorated Poster Board',
-    caption:
-      'A poster board decorated with flowers and papers outdoors.',
+    caption: 'A poster board decorated with flowers and papers outdoors.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Poster Presentation',
@@ -443,8 +417,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-poster-2023',
     title: 'Poster Board, 15 November 2023',
-    caption:
-      'A poster presentation board photographed on 15 November 2023.',
+    caption: 'A poster presentation board photographed on 15 November 2023.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: '2023-11-15',
@@ -455,8 +428,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-lab-speaker',
     title: 'Lab Session with a Guest Speaker',
-    caption:
-      'A guest speaker addressing students in the computer lab.',
+    caption: 'A guest speaker addressing students in the computer lab.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Lab Session',
@@ -467,8 +439,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-workshop',
     title: 'Workshop: Colour Models',
-    caption:
-      'Presenting colour models at the whiteboard during a workshop.',
+    caption: 'Presenting colour models at the whiteboard during a workshop.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Workshop',
@@ -479,8 +450,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-podium',
     title: 'Flower-Decorated Podium',
-    caption:
-      'The podium and stage set up with fresh flowers before the programme.',
+    caption: 'The podium and stage set up with fresh flowers before the programme.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'Event Setup',
@@ -491,8 +461,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-rangoli-1',
     title: 'CSE Rangoli Floor Art',
-    caption:
-      'The CSE emblem painted as floor art.',
+    caption: 'The CSE emblem painted as floor art.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'CSE Floor Art',
@@ -503,8 +472,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-dept-rangoli-2',
     title: 'CSE Rangoli Floor Art II',
-    caption:
-      'Another piece of floor art from the department.',
+    caption: 'Another piece of floor art from the department.',
     category: 'department',
     categoryLabel: 'Department & Events',
     date: 'CSE Floor Art',
@@ -512,22 +480,25 @@ export const galleryItems: GalleryItem[] = [
     image: photo('04_Department_Events', 'Dept_19_CSE_Rangoli_Floor_Art_2.jpg'),
     fit: 'contain',
   },
+
+  // ---- 05_Trips_and_Other_Memories ----
+  // FIXED: the old Memory_01_Rickshaw_Van_Journey.jpg is not in your Gallery folder.
+  // The actual photo is "Experience of Hall's Market.jpg". Rename it to the filename below.
   {
-    id: 'gal-mem-rickshaw',
-    title: 'Rickshaw Van Journey',
+    id: 'gal-mem-halls-market',
+    title: "Experience of Hall's Market",
     caption:
-      'A ride on a rickshaw van, one of the small everyday memories.',
+      'Riding back on a van with the groceries from the hall market, one of the small everyday memories of hostel life.',
     category: 'memories',
     categoryLabel: 'Memories',
-    date: 'Trips',
-    image: photo('05_Trips_and_Other_Memories', 'Memory_01_Rickshaw_Van_Journey.jpg'),
+    date: 'Hostel Life',
+    image: photo('05_Trips_and_Other_Memories', 'Memory_01_Experience_of_Halls_Market.jpg'),
     fit: 'contain',
   },
   {
     id: 'gal-mem-craft',
     title: 'Craft Materials Workspace',
-    caption:
-      'Craft materials, papers and laptops laid out while preparing for an event.',
+    caption: 'Craft materials, papers and laptops laid out while preparing for an event.',
     category: 'memories',
     categoryLabel: 'Memories',
     date: 'Preparation',
@@ -537,8 +508,7 @@ export const galleryItems: GalleryItem[] = [
   {
     id: 'gal-mem-choices',
     title: '"You Make Your Own Choices"',
-    caption:
-      'A framed quote on the wall that stayed with me.',
+    caption: 'A framed quote on the wall that stayed with me.',
     category: 'memories',
     categoryLabel: 'Memories',
     date: 'Memories',
@@ -547,7 +517,7 @@ export const galleryItems: GalleryItem[] = [
   },
 
   // ------------------------------------------------------------
-  // Earlier items (certificate plates without a photo yet + 2 bundled images)
+  // Earlier items (certificate plates without a photo yet)
   // Add `image: photo('03_Certificates_and_Awards', 'your-file.jpg')` when you have the photo.
   // ------------------------------------------------------------
   {
@@ -563,18 +533,6 @@ export const galleryItems: GalleryItem[] = [
     fit: 'contain',
   },
   {
-    id: 'gal-ceremony-stage',
-    title: 'Academic Honors & Award Ceremony',
-    caption:
-      'Memorable stage moments from the annual university academic recognition and certificate distribution ceremony.',
-    category: 'events',
-    categoryLabel: 'Campus & Events',
-    date: 'Academic Ceremony',
-    location: 'University Auditorium',
-    image: auditoriumCeremonyImg,
-    fit: 'cover',
-  },
-  {
     id: 'gal-scholarship-1st-year',
     title: '1st Year — 2nd Position & Scholarship',
     caption:
@@ -585,18 +543,6 @@ export const galleryItems: GalleryItem[] = [
     location: 'Jamalpur Science & Technology University',
     highlightBadge: '1st Year Merit Award',
     fit: 'contain',
-  },
-  {
-    id: 'gal-campus-walk',
-    title: 'University Campus & CSE Journey',
-    caption:
-      'Everyday moments on campus — moving between programming labs, project discussions, and coursework sessions.',
-    category: 'campus',
-    categoryLabel: 'Campus & Events',
-    date: 'Undergraduate Life',
-    location: 'JSTU Campus',
-    image: campusMilestoneImg,
-    fit: 'cover',
   },
   {
     id: 'gal-ml-certification',
