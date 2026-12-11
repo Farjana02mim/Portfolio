@@ -22,6 +22,7 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ResumeModal } from './components/ResumeModal';
 import { BackToTop } from './components/BackToTop';
+import { Gallery } from './components/Gallery';
 
 const sectionIds = [
   'hero',
@@ -33,6 +34,7 @@ const sectionIds = [
   'journey',
   'certifications',
   'achievements',
+  'gallery',
   'resume',
   'profiles',
   'github',
@@ -100,6 +102,7 @@ export default function App() {
         <Achievements
           isDark={isDark}
         />
+        <Gallery isDark={isDark} />
 
         <ResumeSection
           isDark={isDark}

@@ -37,6 +37,7 @@ export function Navbar({
     { name: "Education", href: "#education" },
     { name: "Certifications", href: "#certifications" },
     { name: "Achievements", href: "#achievements" },
+    { name: 'Gallery', href: '#gallery' },
     { name: "Resume", href: "#resume" },
     { name: "GitHub", href: "#github" },
     { name: "Contact", href: "#contact" },

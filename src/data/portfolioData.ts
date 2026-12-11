@@ -9,7 +9,7 @@ import {
   DeveloperProfile,
   GitHubRepo,
   StatItem,
-} from "../types";
+} from "../types/index";
 
 export const personalInfo = {
   name: "Farjana Akter Mim",
@@ -20,7 +20,7 @@ export const personalInfo = {
     "I'm a CSE student passionate about web development, software engineering, machine learning, and building practical projects to solve real-world problems.",
   aboutBio: [
     "I’m a Computer Science and Engineering student who enjoys turning ideas into practical projects. I’m currently building my skills in web development, software engineering, machine learning, and problem solving through coursework and hands-on projects.",
-    "My learning journey includes developing web applications, exploring machine learning workflows, working with computer graphics and digital image processing, and continuously improving my programming skills.",
+    "My learning journey includes developing web applications, exploring machine learning workflows, working with computer graphics, digital image processing, and embedded systems, and continuously improving my programming skills.",
   ],
   email: "farjanaaktermim330@gmail.com",
   github: "https://github.com/Farjana02mim",
@@ -35,19 +35,19 @@ export const personalInfo = {
 export const quickStats: StatItem[] = [
   {
     label: "Academic & Personal Projects",
-    value: "8+",
-    subtext: "Web, ML & Graphics",
+    value: "18+",
+    subtext: "Web, ML, Graphics & Embedded",
     icon: "FolderGit2",
   },
   {
     label: "Technologies Learned",
-    value: "12+",
-    subtext: "React, Node, Python, C++",
+    value: "15+",
+    subtext: "React, Node, Python, C++, Arduino",
     icon: "Layers",
   },
   {
     label: "GitHub Repositories",
-    value: "9+",
+    value: "20+",
     subtext: "Open-source project code",
     icon: "GitPullRequest",
   },
@@ -72,6 +72,11 @@ export const skillCategories: SkillCategory[] = [
       { name: "Python", level: "Proficient", tag: "ML & Scripting" },
       { name: "Java", level: "Proficient", tag: "OOP" },
       { name: "JavaScript", level: "Proficient", tag: "ES6+ & Web" },
+      {
+        name: "Assembly Language",
+        level: "Developing",
+        tag: "Low-Level Programming",
+      },
     ],
   },
   {
@@ -159,7 +164,7 @@ export const skillCategories: SkillCategory[] = [
     title: "Other Areas",
     icon: "Layers",
     description:
-      "Specialized academic computing domains and systems engineering coursework.",
+      "Specialized academic computing domains, embedded systems, and systems engineering coursework.",
     skills: [
       { name: "Computer Graphics", level: "Developing", tag: "2D/3D & OpenGL" },
       {
@@ -171,6 +176,16 @@ export const skillCategories: SkillCategory[] = [
         name: "Microprocessors and Microcontrollers",
         level: "Developing",
         tag: "Architecture & Assembly",
+      },
+      {
+        name: "Arduino & Embedded Systems",
+        level: "Developing",
+        tag: "Sensors, Motors & Circuits",
+      },
+      {
+        name: "Digital Electronics",
+        level: "Developing",
+        tag: "Logic Gates & Displays",
       },
       {
         name: "System Analysis and Design",
@@ -283,6 +298,31 @@ export const projects: Project[] = [
     badge: "Featured Project",
   },
   {
+    id: "tuition-bd",
+    title: "TuitionBD",
+    category: "web",
+    categoryLabel: "Web Development",
+    description:
+      "A tuition-finding platform that connects students and guardians with tutors, with a React frontend and a REST API backend.",
+    longDescription:
+      "A full-stack tuition-finding web application that helps students and guardians discover tutors and post tuition requests. The client provides a responsive interface for browsing and managing profiles, while the server handles authentication, data management, and RESTful API endpoints.",
+    // TODO: confirm the exact tech stack from your repositories
+    technologies: [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "REST API",
+    ],
+    githubClient: "https://github.com/Farjana02mim/tuitionBD_Client",
+    githubServer: "https://github.com/Farjana02mim/tuitionBD_Server",
+    github: "https://github.com/Farjana02mim/tuitionBD_Client",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Full-Stack Project",
+  },
+  {
     id: "rainfall-prediction",
     title: "Rainfall Prediction Classifier",
     category: "ml",
@@ -327,14 +367,144 @@ export const projects: Project[] = [
     category: "other",
     categoryLabel: "Other",
     description:
-      "Built as a hands-on project to practice object-oriented programming, data structures, and file handling in C++.",
+      "Console-based object-oriented academic administration system built with C++ and binary file storage.",
     longDescription:
-      "An academic project focused on implementing a university management system and applying core programming, class architecture, and file storage concepts.",
+      "An academic project implementing a university management system with class hierarchies applying inheritance, encapsulation, and polymorphism, along with persistent file storage for managing student records, course enrollment, and grade calculation.",
     technologies: ["C++", "OOP", "Data Structures", "File Handling"],
     github: "https://github.com/Farjana02mim/University_Management_System",
     liveDemo: undefined,
     featured: false,
     badge: "Academic Project",
+  },
+  {
+    id: "jstu-management-system",
+    title: "JSTU Management System",
+    category: "other",
+    categoryLabel: "Other",
+    description:
+      "Management system built for Jamalpur Science and Technology University to digitize and organize academic and administrative records.",
+    longDescription:
+      "An academic project that provides a centralized system for managing university records such as students, departments, and academic information, using structured data handling and CRUD operations to replace manual record keeping.",
+    // TODO: confirm the actual stack from the repository
+    technologies: ["C++", "OOP", "File Handling"],
+    github: "https://github.com/Farjana02mim/JSTU-Management-System",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Academic Project",
+  },
+  {
+    id: "obstacle-avoiding-robot",
+    title: "Obstacle Avoiding Robot",
+    category: "other",
+    categoryLabel: "Embedded Systems",
+    description:
+      "Autonomous Arduino-based robot that detects obstacles in its path and navigates around them without human control.",
+    longDescription:
+      "An Arduino robotics project that uses an ultrasonic sensor to measure distance in real time, with motor-driver control logic that makes the robot stop, turn, and re-route itself automatically around obstacles.",
+    technologies: ["Arduino", "C++", "Ultrasonic Sensor", "Motor Driver"],
+    github: "https://github.com/Farjana02mim/Obstacle-Avoiding-Robot",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Embedded Project",
+  },
+  {
+    id: "stepper-motor-control",
+    title: "Stepper Motor Control",
+    category: "other",
+    categoryLabel: "Embedded Systems",
+    description:
+      "Arduino project for controlling the rotation, direction, and step count of a stepper motor with precise positioning.",
+    longDescription:
+      "An embedded systems project that interfaces a stepper motor with a driver module and Arduino, implementing control code for speed, direction, and rotation angle for accurate step-by-step movement.",
+    technologies: ["Arduino", "C++", "Stepper Motor", "Embedded Systems"],
+    github: "https://github.com/Farjana02mim/Stepper-Motor",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Embedded Project",
+  },
+  {
+    id: "seven-segment-arduino",
+    title: "Seven Segment Display with Arduino Uno",
+    category: "other",
+    categoryLabel: "Embedded Systems",
+    description:
+      "Arduino Uno project that drives a seven-segment display to show digits through digital output pin control.",
+    longDescription:
+      "A digital electronics project that maps Arduino digital pins to display segments to render the digits 0-9, with logic for counting and displaying numbers.",
+    technologies: [
+      "Arduino Uno",
+      "C++",
+      "Seven Segment Display",
+      "Digital Electronics",
+    ],
+    github: "https://github.com/Farjana02mim/Seven-Segment-Arduino-Uno",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Embedded Project",
+  },
+  {
+    id: "logic-gates-arduino",
+    title: "Logic Gates with Arduino",
+    category: "other",
+    categoryLabel: "Embedded Systems",
+    description:
+      "Arduino implementation of basic logic gates that demonstrates digital logic behavior with real hardware inputs and outputs.",
+    longDescription:
+      "A hardware project implementing AND, OR, NOT, and other gate operations using Arduino input and output pins, verifying truth tables with switches and LEDs to connect theory with practice.",
+    technologies: ["Arduino", "C++", "Digital Logic", "LEDs"],
+    github: "https://github.com/Farjana02mim/LogicGatesAuduino",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Embedded Project",
+  },
+  {
+    id: "light-sensor-ldr",
+    title: "Light Sensor using LDR",
+    category: "other",
+    categoryLabel: "Embedded Systems",
+    description:
+      "Light-sensing circuit that uses an LDR with Arduino to detect ambient brightness and trigger actions automatically.",
+    longDescription:
+      "An Arduino project that reads analog values from a Light Dependent Resistor to measure surrounding light intensity, with threshold-based logic that switches outputs on or off, like an automatic night light.",
+    technologies: ["Arduino", "C++", "LDR", "Analog Sensors"],
+    github: "https://github.com/Farjana02mim/Light_Sensor_LDR",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Embedded Project",
+  },
+  {
+    id: "traffic-light-system",
+    title: "Traffic Light Controller",
+    category: "other",
+    categoryLabel: "Embedded Systems",
+    description:
+      "Arduino-based traffic light simulation that cycles through red, yellow, and green signals with timed control logic.",
+    longDescription:
+      "An embedded programming project that designs a timing sequence for signal changes using LEDs and Arduino digital outputs, modeling real-world traffic control behavior.",
+    technologies: ["Arduino", "C++", "LEDs", "Embedded Systems"],
+    github: "https://github.com/Farjana02mim/Traffic_Light",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Embedded Project",
+  },
+  {
+    id: "assembly-language-programs",
+    title: "Assembly Language Programs",
+    category: "other",
+    categoryLabel: "Low-Level Programming",
+    description:
+      "Collection of low-level assembly programs demonstrating registers, memory operations, and processor-level instruction flow.",
+    longDescription:
+      "A collection of assembly programs covering arithmetic, loops, conditionals, and input/output operations, built to understand how high-level code maps to machine-level instructions.",
+    technologies: [
+      "Assembly Language",
+      "Low-Level Programming",
+      "Computer Architecture",
+    ],
+    github: "https://github.com/Farjana02mim/Assembly_Language",
+    liveDemo: undefined,
+    featured: false,
+    badge: "Learning Repository",
   },
   {
     id: "basics-of-cg",
@@ -480,6 +650,21 @@ export const learningJourney: TimelineItem[] = [
     icon: "Server",
   },
   {
+    id: "embedded-systems",
+    title: "Embedded Systems & Hardware",
+    period: "Hardware Meets Code",
+    category: "Embedded & Low-Level",
+    description:
+      "Building hardware projects with Arduino, including sensors, motors, displays, and logic circuits, along with assembly language programming to understand how code runs on the processor.",
+    skills: [
+      "Arduino",
+      "Assembly Language",
+      "Digital Electronics",
+      "Sensors & Motors",
+    ],
+    icon: "Terminal",
+  },
+  {
     id: "machine-learning",
     title: "Machine Learning",
     period: "Data & Intelligence",
@@ -502,7 +687,7 @@ export const learningJourney: TimelineItem[] = [
     period: "Practical Systems",
     category: "Practical Systems & Graphics",
     description:
-      "Building integrated software systems like Zap Shift, Art Gallery, Pet Adoption Supply, computer graphics renderers in OpenGL, and digital image processing applications.",
+      "Building integrated software systems like Zap Shift, Art Gallery, Pet Adoption Supply, TuitionBD, computer graphics renderers in OpenGL, and digital image processing applications.",
     skills: [
       "Full-Stack Systems",
       "Computer Graphics",
@@ -754,7 +939,7 @@ export const achievementsData: AchievementItem[] = [
     organization: "Jamalpur Science & Technology University",
     date: "2024",
     description:
-      'Secured 3rd position in a subject-based video content competition themed "Smriti, Sangram O Rashtrachinta: July-August 2024 Sмrone" on the July Uprising.',
+      'Secured 3rd position in a subject-based video content competition themed "Smriti, Sangram O Rashtrachinta: July-August 2024 Smrone" on the July Uprising.',
     icon: "Award",
     isPlaceholder: false,
     image: "/certificates/july-uprising-day-2024.png",
@@ -822,166 +1007,127 @@ export const achievementsData: AchievementItem[] = [
   },
   {
     id: "jstu-seminar-competitive-programming-2026",
-
     title: "JSTU Seminar 2026 — Competitive Programming & Problem-Solving",
-
     category: "Seminar",
-
     organization: "Institutional Quality Assurance Cell (IQAC), JSTU",
-
     date: "27 August 2026",
-
     description:
       'Participated in the seminar "Competitive Programming and Problem-Solving for Career Excellence," organized by the Institutional Quality Assurance Cell (IQAC), JSTU, with technical support from the Department of CSE, JSTU. The keynote speaker was Professor Dr. Md. Kaykobad, Distinguished Professor, Department of CSE, BRAC University.',
-
     icon: "Code2",
-
     isPlaceholder: false,
-
     image: "/certificates/jstu-seminar-competitive-programming-2026.png",
   },
   {
     id: "jstu-iupc-2026-participation",
-
     title: "JSTU IUPC 2026 — Participation Certificate",
-
     category: "Programming Contest",
-
     organization: "JSTU Inter-University Programming Contest",
-
     date: "2026",
-
     description:
       "Successfully participated in the JSTU Inter-University Programming Contest 2026, demonstrating active engagement, competitive programming skills, teamwork, and problem-solving abilities.",
-
     icon: "Code2",
-
     isPlaceholder: false,
-
     image: "/certificates/jstu-iupc-2026-participation.png",
   },
   {
     id: "jstu-iupc-top-girls-team-2026",
-
     title: "JSTU IUPC 2026 — Top Girls Team",
-
     category: "Programming Contest",
-
     organization: "JSTU Inter-University Programming Contest",
-
     date: "2026",
-
     description:
       "Recognized as a member of the Top Girls Team for outstanding performance, active participation, and strong problem-solving skills in the Inter-University Programming Contest 2026.",
-
     icon: "Trophy",
-
     isPlaceholder: false,
-
     image: "/certificates/top-girls-team-iupc-2026.png",
   },
   {
     id: "coldcofe-webinar-2026-career-guideline-mnc",
-
     title:
       "ColdCofe Webinar 2026 — Career Guideline & Preparation About the Multinational Company in Bangladesh",
-
     category: "Webinar",
-
     organization: "ColdCofe Global Tech Community",
-
     date: "2026",
-
     description:
       "Successfully participated in the webinar on Career Guideline & Preparation About the Multinational Company in Bangladesh, organized by ColdCofe Global Tech Community in collaboration with IEEE JSTU Student Branch, IEEE HSTU Student Branch, JSTU Robotics Club, and other partner organizations. The session was led by Abdullah Al Mamun, Founder & CTO of ColdCofe, offering practical guidance on career preparation and professional growth in multinational companies.",
-
     icon: "Briefcase",
-
     isPlaceholder: false,
-
     image: "/certificates/coldcofe-webinar-career-guideline-2026.png",
   },
   {
     id: "grameenphone-academy-genai-prompt-engineering-2026",
-
     title: "Grameenphone Academy — GenAI and Prompt Engineering",
-
     category: "Course",
-
     organization: "Grameenphone Academy",
-
     date: "2026",
-
     description:
       "Successfully completed the course on GenAI and Prompt Engineering, organized by Grameenphone Academy. Gained practical knowledge on generative AI tools, effective prompt writing techniques, and their application in text, image, video, and voice generation for improved productivity.",
-
     icon: "Sparkles",
-
     isPlaceholder: false,
-
     image:
       "/certificates/grameenphone-academy-genai-prompt-engineering-2026.png",
   },
   {
     id: "grameenphone-academy-personal-branding-ai-era-2026",
-
     title: "Grameenphone Academy — Personal Branding in AI Era",
-
     category: "Course",
-
     organization: "Grameenphone Academy",
-
     date: "2026",
-
     description:
       "Successfully completed the course on Personal Branding in AI Era, organized by Grameenphone Academy. Learned how to build an authentic personal brand through value creation, unique value proposition, profile optimization, and the ethical use of AI in professional development.",
-
     icon: "UserCircle",
-
     isPlaceholder: false,
-
     image:
       "/certificates/grameenphone-academy-personal-branding-ai-era-2026.png",
   },
   {
     id: "grameenphone-academy-career-with-ai-2026",
-
     title: "Grameenphone Academy — Career with AI",
-
     category: "Course",
-
     organization: "Grameenphone Academy (in collaboration with LEAD Academy)",
-
     date: "2026",
-
     description:
       "Successfully completed the course on Career with AI, organized by Grameenphone Academy in collaboration with LEAD Academy. Covered practical career skills including resume optimization, effective workplace communication, interview preparation using the STAR method, and leveraging AI tools for career growth and future-of-work readiness.",
-
     icon: "Briefcase",
-
     isPlaceholder: false,
-
     image: "/certificates/grameenphone-academy-career-with-ai-2026.png",
   },
   {
     id: "science-spark-cyber-security-awareness-2026",
-
     title: "Cyber Security Awareness Workshop — Certificate of Participation",
-
     category: "Workshop",
-
     organization: "Science Spark (Media Partner: The Elevatex)",
-
     date: "10 September 2026",
-
     description:
       "Successfully participated in the Cyber Security Awareness Workshop organized by Science Spark. Covered the fundamentals of cyber security and why it matters, common cyber threats, phishing and online scams, password security, two-factor authentication (2FA), and safe internet habits — with an emphasis on digital privacy, responsible internet usage, and building individual awareness for a safer digital environment.",
-
     icon: "ShieldCheck",
-
     isPlaceholder: false,
-
     image: "/certificates/science-spark-cyber-security-awareness-2026.png",
+  },
+  {
+    id: "begum-khaleda-zia-5km-marathon-2026",
+    title: "Begum Khaleda Zia 5KM Marathon — Certificate of Participation",
+    category: "Sports",
+    organization:
+      "Bangladesh Jatiyotabadi Chatrodol, Jamalpur Science & Technology University",
+    date: "30 October 2026",
+    description:
+      "Successfully participated in the Begum Khaleda Zia 5KM Marathon organized by Bangladesh Jatiyotabadi Chatrodol, Jamalpur Science and Technology University, held on Friday, 30 October 2026. Participated as a runner with BIB Number 2202077.",
+    icon: "Award",
+    isPlaceholder: false,
+    image: "/certificates/begum-khaleda-zia-5km-marathon-2026.jpeg",
+  },
+  {
+    id: "science-spark-legal-awareness-2026",
+    title: "Basic Legal Awareness & Rights Workshop — Certificate of Participation",
+    category: "Workshop",
+    organization: "Science Spark",
+    date: "7 November 2026",
+    description:
+      "Successfully participated in the workshop \"Basic Legal Awareness & Rights,\" organized by Science Spark. The workshop focused on building awareness of fundamental legal rights and responsibilities, with an emphasis on informed decision-making, personal growth, and academic excellence. Certificate ID: SL-SSWS0019B.",
+    icon: "ShieldCheck",
+    isPlaceholder: false,
+    image: "/certificates/science-spark-legal-awareness-workshop-2026.png",
   },
 ];
 
@@ -992,10 +1138,10 @@ export const developerProfiles: DeveloperProfile[] = [
     username: "Farjana02mim",
     url: "https://github.com/Farjana02mim",
     description:
-      "Explore my open-source code repositories, academic projects, computer graphics code, and machine learning pipelines.",
+      "Explore my open-source code repositories, academic projects, computer graphics code, embedded systems work, and machine learning pipelines.",
     icon: "Github",
     accentColor: "from-blue-500/20 to-indigo-500/10",
-    stats: "9+ Repositories • Active Building",
+    stats: "20+ Repositories • Active Building",
   },
   {
     id: "linkedin",
@@ -1103,6 +1249,30 @@ export const githubRepos: GitHubRepo[] = [
     updatedAt: "Recently Updated",
   },
   {
+    name: "tuitionBD_Client",
+    description:
+      "Responsive React frontend for TuitionBD, a platform connecting students and guardians with tutors.",
+    language: "JavaScript / React",
+    languageColor: "#f7df1e",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/tuitionBD_Client",
+    topics: ["react", "tailwindcss", "frontend", "tuition", "full-stack"],
+    updatedAt: "Recently Updated",
+  },
+  {
+    name: "tuitionBD_Server",
+    description:
+      "Node.js and Express REST API backend handling authentication, tutor data, and tuition requests for TuitionBD.",
+    language: "JavaScript / Node.js",
+    languageColor: "#68a063",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/tuitionBD_Server",
+    topics: ["nodejs", "express", "rest-api", "mongodb"],
+    updatedAt: "Recently Updated",
+  },
+  {
     name: "Rainfall_Prediction",
     description:
       "Supervised classification workflows for rainfall prediction using weather data and Scikit-learn.",
@@ -1117,13 +1287,25 @@ export const githubRepos: GitHubRepo[] = [
   {
     name: "University_Management_System",
     description:
-      "Comprehensive system for managing student records, academic courses, and departmental operations.",
+      "Console-based object-oriented academic administration system in C++ with binary file storage for student records, course enrollment, and grades.",
     language: "C++",
     languageColor: "#f34b7d",
     stars: 1,
     forks: 0,
     url: "https://github.com/Farjana02mim/University_Management_System",
     topics: ["cpp", "system-management", "oop", "data-structures"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "JSTU-Management-System",
+    description:
+      "Management system for Jamalpur Science and Technology University to digitize and organize academic and administrative records.",
+    language: "C++",
+    languageColor: "#f34b7d",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/JSTU-Management-System",
+    topics: ["cpp", "system-management", "oop", "file-handling"],
     updatedAt: "Active Repository",
   },
   {
@@ -1160,6 +1342,90 @@ export const githubRepos: GitHubRepo[] = [
     forks: 0,
     url: "https://github.com/Farjana02mim/Basics_of_CG",
     topics: ["algorithms", "bresenham", "dda", "computer-graphics"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "Obstacle-Avoiding-Robot",
+    description:
+      "Autonomous Arduino robot that uses an ultrasonic sensor and motor driver to detect and avoid obstacles.",
+    language: "C++ / Arduino",
+    languageColor: "#bd79d1",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/Obstacle-Avoiding-Robot",
+    topics: ["arduino", "robotics", "ultrasonic-sensor", "embedded-systems"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "Stepper-Motor",
+    description:
+      "Arduino project for controlling the speed, direction, and step count of a stepper motor.",
+    language: "C++ / Arduino",
+    languageColor: "#bd79d1",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/Stepper-Motor",
+    topics: ["arduino", "stepper-motor", "embedded-systems"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "Seven-Segment-Arduino-Uno",
+    description:
+      "Arduino Uno project that drives a seven-segment display to show digits using digital output pins.",
+    language: "C++ / Arduino",
+    languageColor: "#bd79d1",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/Seven-Segment-Arduino-Uno",
+    topics: ["arduino", "seven-segment", "digital-electronics"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "LogicGatesAuduino",
+    description:
+      "Arduino implementation of basic logic gates, verified with switches and LEDs against truth tables.",
+    language: "C++ / Arduino",
+    languageColor: "#bd79d1",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/LogicGatesAuduino",
+    topics: ["arduino", "logic-gates", "digital-logic"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "Light_Sensor_LDR",
+    description:
+      "Light-sensing circuit using an LDR and Arduino to detect brightness and trigger outputs automatically.",
+    language: "C++ / Arduino",
+    languageColor: "#bd79d1",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/Light_Sensor_LDR",
+    topics: ["arduino", "ldr", "analog-sensors", "embedded-systems"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "Traffic_Light",
+    description:
+      "Arduino-based traffic light simulation with timed red, yellow, and green signal sequences.",
+    language: "C++ / Arduino",
+    languageColor: "#bd79d1",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/Traffic_Light",
+    topics: ["arduino", "traffic-light", "embedded-systems"],
+    updatedAt: "Active Repository",
+  },
+  {
+    name: "Assembly_Language",
+    description:
+      "Collection of assembly programs covering arithmetic, loops, conditionals, and I/O to explore processor-level instruction flow.",
+    language: "Assembly",
+    languageColor: "#6E4C13",
+    stars: 0,
+    forks: 0,
+    url: "https://github.com/Farjana02mim/Assembly_Language",
+    topics: ["assembly", "low-level", "computer-architecture"],
     updatedAt: "Active Repository",
   },
 ];

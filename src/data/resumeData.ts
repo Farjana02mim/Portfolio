@@ -1,11 +1,11 @@
-import { ResumeData } from "../types";
+import { ResumeData } from "../types/index";
 
 export const initialResumeData: ResumeData = {
   name: "FARJANA AKTER MIM",
   title: "Computer Science & Engineering Student",
   subtitle: "B.Sc in CSE | Aspiring Full-Stack Developer & ML Enthusiast",
   summary:
-    "Proactive Computer Science and Engineering undergraduate with strong foundations in algorithms, full-stack web development, and machine learning workflows. Experienced in developing scalable web applications using React, Node.js, Express, and MongoDB, alongside training predictive models with Python and Scikit-learn. Proven academic excellence with 2 consecutive Merit Scholarships (2nd Position) and recognized competitive team participation.",
+    "Proactive Computer Science and Engineering undergraduate with strong foundations in algorithms, full-stack web development, machine learning workflows, and embedded systems. Experienced in developing scalable web applications using React, Node, Express, and MongoDB, training predictive models with Python and Scikit-learn, and building Arduino-based hardware projects. Proven academic excellence with 2 consecutive Merit Scholarships (2nd Position) and recognized competitive team participation.",
 
   // Contact details
   email: "farjanaaktermim330@gmail.com",
@@ -67,6 +67,7 @@ export const initialResumeData: ResumeData = {
   // Technical Skills formatted for ATS scanning
   skills: {
     programming: [
+      "Assembly Language",
       "C",
       "C++",
       "Python",
@@ -108,6 +109,8 @@ export const initialResumeData: ResumeData = {
       "Computer Graphics & OpenGL",
       "Digital Image Processing",
       "Microprocessors & Microcontrollers",
+      "Arduino & Embedded Systems",
+      "Digital Electronics",
       "System Analysis & Design",
     ],
   },
@@ -220,6 +223,32 @@ export const initialResumeData: ResumeData = {
       featured: true,
     },
     {
+      id: "tuition-bd",
+      name: "TuitionBD — Tutor & Tuition Finding Platform",
+      category: "web",
+      description:
+        "Full-stack tuition-finding platform that connects students and guardians with tutors across Bangladesh.",
+      bulletPoints: [
+        "Built a responsive user interface for browsing tutors, posting tuition requests, and managing profiles.",
+        "Developed RESTful endpoints for user registration, login, and tuition post management.",
+        "Designed database models and server-side logic to support secure and scalable data handling.",
+      ],
+      // TODO: confirm the actual tech stack from the repositories
+      technologies: [
+        "React",
+        "Tailwind CSS",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST API",
+      ],
+      githubUrl: "https://github.com/Farjana02mim/tuitionBD_Client",
+      githubClientUrl: "https://github.com/Farjana02mim/tuitionBD_Client",
+      githubServerUrl: "https://github.com/Farjana02mim/tuitionBD_Server",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
       id: "rainfall-prediction",
       name: "Rainfall Prediction Classifier — Machine Learning Pipeline",
       category: "ml",
@@ -277,6 +306,135 @@ export const initialResumeData: ResumeData = {
       liveUrl: undefined,
       featured: false,
     },
+    {
+      id: "jstu-management-system",
+      name: "JSTU Management System",
+      category: "system",
+      description:
+        "Management system built for Jamalpur Science and Technology University to digitize and organize academic and administrative records.",
+      bulletPoints: [
+        "Developed a centralized system to manage university records such as students, departments, and academic information.",
+        "Implemented structured data handling and CRUD operations to replace manual, paper-based record keeping.",
+      ],
+      technologies: ["TypeScript", "React", "Firebase"],
+      githubUrl: "https://github.com/Farjana02mim/JSTU-Management-System",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
+      id: "obstacle-avoiding-robot",
+      name: "Obstacle Avoiding Robot",
+      category: "embedded",
+      description:
+        "Autonomous Arduino-based robot that detects obstacles in its path and navigates around them without human control.",
+      bulletPoints: [
+        "Integrated an ultrasonic sensor with Arduino to measure distance and detect obstacles in real time.",
+        "Programmed motor-driver control logic so the robot stops, turns, and re-routes itself automatically.",
+      ],
+      technologies: ["Arduino", "C++", "Ultrasonic Sensor", "Motor Driver"],
+      githubUrl: "https://github.com/Farjana02mim/Obstacle-Avoiding-Robot",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
+      id: "stepper-motor-control",
+      name: "Stepper Motor Control",
+      category: "embedded",
+      description:
+        "Arduino project for controlling the rotation, direction, and step count of a stepper motor with precise positioning.",
+      bulletPoints: [
+        "Interfaced a stepper motor with a driver module and Arduino for accurate step-by-step movement.",
+        "Implemented control code for speed, direction, and rotation angle using embedded C++.",
+      ],
+      technologies: ["Arduino", "C++", "Stepper Motor", "Embedded Systems"],
+      githubUrl: "https://github.com/Farjana02mim/Stepper-Motor",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
+      id: "seven-segment-arduino",
+      name: "Seven Segment Display with Arduino Uno",
+      category: "embedded",
+      description:
+        "Arduino Uno project that drives a seven-segment display to show digits through digital output pin control.",
+      bulletPoints: [
+        "Mapped Arduino digital pins to the display segments to render the digits 0-9.",
+        "Wrote logic for counting and displaying numbers, strengthening digital electronics fundamentals.",
+      ],
+      technologies: [
+        "Arduino Uno",
+        "C++",
+        "Seven Segment Display",
+        "Digital Electronics",
+      ],
+      githubUrl: "https://github.com/Farjana02mim/Seven-Segment-Arduino-Uno",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
+      id: "logic-gates-arduino",
+      name: "Logic Gates Simulation with Arduino",
+      category: "embedded",
+      description:
+        "Arduino implementation of basic logic gates that demonstrates digital logic behavior with real hardware inputs and outputs.",
+      bulletPoints: [
+        "Implemented AND, OR, NOT, and other gate operations using Arduino input and output pins.",
+        "Verified truth tables on hardware with switches and LEDs to connect theory with practice.",
+      ],
+      technologies: ["Arduino", "C++", "Digital Logic", "LEDs"],
+      githubUrl: "https://github.com/Farjana02mim/LogicGatesAuduino",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
+      id: "light-sensor-ldr",
+      name: "Light Sensor using LDR",
+      category: "embedded",
+      description:
+        "Light-sensing circuit that uses an LDR with Arduino to detect ambient brightness and trigger actions automatically.",
+      bulletPoints: [
+        "Read analog values from a Light Dependent Resistor to measure surrounding light intensity.",
+        "Programmed threshold-based logic to switch outputs on or off, like an automatic night light.",
+      ],
+      technologies: ["Arduino", "C++", "LDR", "Analog Sensors"],
+      githubUrl: "https://github.com/Farjana02mim/Light_Sensor_LDR",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
+      id: "traffic-light-system",
+      name: "Traffic Light Controller",
+      category: "embedded",
+      description:
+        "Arduino-based traffic light simulation that cycles through red, yellow, and green signals with timed control logic.",
+      bulletPoints: [
+        "Designed a timing sequence for signal changes using LEDs and Arduino digital outputs.",
+        "Applied embedded programming concepts to model real-world traffic control behavior.",
+      ],
+      technologies: ["Arduino", "C++", "LEDs", "Embedded Systems"],
+      githubUrl: "https://github.com/Farjana02mim/Traffic_Light",
+      liveUrl: undefined,
+      featured: false,
+    },
+    {
+      id: "assembly-language-programs",
+      name: "Assembly Language Programs",
+      category: "embedded",
+      description:
+        "Collection of low-level assembly programs demonstrating registers, memory operations, and processor-level instruction flow.",
+      bulletPoints: [
+        "Wrote assembly programs covering arithmetic, loops, conditionals, and input/output operations.",
+        "Gained hands-on understanding of how high-level code maps to machine-level instructions.",
+      ],
+      technologies: [
+        "Assembly Language",
+        "Low-Level Programming",
+        "Computer Architecture",
+      ],
+      githubUrl: "https://github.com/Farjana02mim/Assembly_Language",
+      liveUrl: undefined,
+      featured: false,
+    },
   ],
 
   // Relevant Coursework
@@ -292,6 +450,7 @@ export const initialResumeData: ResumeData = {
     "Artificial Intelligence & Machine Learning",
     "Discrete Mathematics",
     "Microprocessors & Microcontrollers",
+    "Embedded Systems",
     "Design and Analysis of Algorithms",
   ],
 
@@ -393,56 +552,35 @@ export const initialResumeData: ResumeData = {
     },
     {
       id: "jstu-iupc-2026",
-
       title: "JSTU IUPC 2026 — Participation Certificate",
-
       category: "Programming Contest",
-
       organization: "JSTU Inter-University Programming Contest",
-
       date: "2026",
-
       description:
         "Successfully participated in the Inter-University Programming Contest 2026, demonstrating enthusiasm, active engagement, and problem-solving skills in competitive programming.",
-
       icon: "Code2",
-
       isPlaceholder: false,
     },
     {
       id: "jstu-iupc-2026-top-girls",
-
       title: "JSTU IUPC 2026 — Top Girls Team",
-
       category: "Programming Contest",
-
       organization: "JSTU Inter-University Programming Contest",
-
       date: "2026",
-
       description:
         "Recognized as a member of the Top Girls Team for outstanding performance, active participation, and strong problem-solving skills in the Inter-University Programming Contest 2026.",
-
       icon: "Trophy",
-
       isPlaceholder: false,
     },
     {
       id: "jstu-seminar-2026-competitive-programming",
-
       title: "JSTU Seminar 2026 — Competitive Programming & Problem-Solving",
-
       category: "Seminar",
-
       organization: "Institutional Quality Assurance Cell (IQAC), JSTU",
-
       date: "2026",
-
       description:
         "Successfully participated in the seminar on Competitive Programming and Problem-Solving for Career Excellence, organized by the Institutional Quality Assurance Cell (IQAC), JSTU, with technical support from the Department of CSE, JSTU. The seminar featured Professor Dr. Md. Kaykobad, Distinguished Professor, Department of CSE, BRAC University, as the keynote speaker.",
-
       icon: "Code2",
-
       isPlaceholder: false,
     },
     {
@@ -501,6 +639,30 @@ export const initialResumeData: ResumeData = {
       icon: "ShieldCheck",
       isPlaceholder: false,
     },
+    {
+      id: "begum-khaleda-zia-5km-marathon-2026",
+      title: "Begum Khaleda Zia 5KM Marathon — Certificate of Participation",
+      category: "Sports",
+      organization:
+        "Bangladesh Jatiyotabadi Chatrodol, Jamalpur Science & Technology University",
+      date: "30 October 2026",
+      description:
+        "Successfully participated in the Begum Khaleda Zia 5KM Marathon organized by Bangladesh Jatiyotabadi Chatrodol, Jamalpur Science and Technology University, held on Friday, 30 October 2026. Participated as a runner with BIB Number 2202077.",
+      icon: "Award",
+      isPlaceholder: false,
+    },
+    {
+      id: "science-spark-legal-awareness-2026",
+      title:
+        "Basic Legal Awareness & Rights Workshop — Certificate of Participation",
+      category: "Workshop",
+      organization: "Science Spark",
+      date: "7 November 2026",
+      description:
+        "Successfully participated in the workshop \"Basic Legal Awareness & Rights,\" organized by Science Spark. The workshop focused on building awareness of fundamental legal rights and responsibilities, with an emphasis on informed decision-making, personal growth, and academic excellence. Certificate ID: SL-SSWS0019B.",
+      icon: "ShieldCheck",
+      isPlaceholder: false,
+    },
   ],
 
   // References
@@ -533,7 +695,7 @@ export const initialResumeData: ResumeData = {
   certificationsNote:
     "More certifications and course completions will be appended regularly.",
   experienceNote:
-    "Building practical industry and academic experience through hands-on full-stack and machine learning software development.",
+    "Building practical industry and academic experience through hands-on full-stack, embedded systems, and machine learning software development.",
 };
 
 export const resumeData = initialResumeData;
