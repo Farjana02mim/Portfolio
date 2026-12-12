@@ -229,6 +229,22 @@ export const galleryItems: GalleryItem[] = [
     fit: "cover",
   },
   {
+    id: "gal-top_girls-team-award",
+    title: "Top Girls Team Prize Money",
+    caption:
+      "Receiving Top Girls Team Prize Money.",
+    category: "certificates",
+    categoryLabel: "Certificates & Awards",
+    date: "Top Girls Team Prize Money",
+    location: "Jamalpur Science & Technology University",
+    image: photo(
+      "03_Certificates_and_Awards",
+      "Blurry_Top_Girls_Envelope_1.jpg",
+    ),
+    highlightBadge: "Prize Money",
+    fit: "cover",
+  },
+  {
     id: "gal-cert-july-trophy",
     title: "July Uprising Day 2025 Trophy",
     caption: "The trophy from the July Uprising Day 2025 programme.",

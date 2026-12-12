@@ -140,7 +140,7 @@ export interface StatItem {
   icon: string;
 }
 
-export type GalleryCategory = 'certificates' | 'events' | 'campus' | 'milestones';
+export type GalleryCategory = 'certificates' | 'events' | 'campus' | 'batchmates' |'memories' |'department';
 
 export interface GalleryItem {
   id: string;
