@@ -140,14 +140,7 @@ export interface StatItem {
   icon: string;
 }
 
-export type GalleryCategory =
-  | 'certificates'
-  | 'batchmates'
-  | 'department'
-  | 'memories'
-  | 'events'
-  | 'campus'
-  | 'milestones';
+export type GalleryCategory = 'certificates' | 'events' | 'campus' | 'milestones';
 
 export interface GalleryItem {
   id: string;
@@ -160,8 +153,6 @@ export interface GalleryItem {
   image?: string;
   highlightBadge?: string;
   fit?: 'contain' | 'cover';
-  /** Shown first in "All" and in the "Best Picks" tab */
-  featured?: boolean;
 }
 
 // ============================================================
@@ -171,7 +162,7 @@ export interface GalleryItem {
 export interface ResumeProject {
   id?: string;
   name: string;
-  category?: 'web' | 'ml' | 'graphics' | 'system' | 'other';
+  category?: 'web' | 'ml' | 'graphics' | 'system' | 'embedded' | 'other';
   description: string;
   bulletPoints?: string[];
   technologies: string[];

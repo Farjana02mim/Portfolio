@@ -9,7 +9,7 @@ import {
   DeveloperProfile,
   GitHubRepo,
   StatItem,
-} from "../types/index";
+} from "../types";
 
 export const personalInfo = {
   name: "Farjana Akter Mim",
